@@ -1,0 +1,8 @@
+# SPDX-FileCopyrightText: 2003 Argonne National Laboratory
+#
+# SPDX-License-Identifier: EPICS
+
+registrar(axi_register_iocsh)
+device(longin,INST_IO,devAxiMmioLi,"devAxiMmio")
+device(int64in,INST_IO,devAxiMmioInt64In,"devAxiMmio")
+device(longout,INST_IO,devAxiMmioLi,"devAxiMmio")

@@ -1,0 +1,55 @@
+registers:
+  - name: FpgaVersion
+    offset: 0x0
+    bitSize: 32
+    bitOffset: 0
+    mode: 'RO'
+
+  - name: ScratchPad
+    offset: 0x4
+    bitSize: 32
+    bitOffset: 0
+    mode: 'RW'
+
+  - name: UpTimeCnt
+    offset: 0x8
+    bitSize: 32
+    bitOffset: 0
+    mode: 'RO'
+
+  - name: FpgaReloadHalt
+    offset: 0x100
+    bitSize: 1
+    bitOffset: 0
+    mode: 'RW'
+
+  - name: FpgaReload
+    offset: 0x104
+    bitSize: 1
+    bitOffset: 0
+    mode: 'RW'
+
+  - name: FpgaReloadAddress
+    offset: 0x108
+    bitSize: 32
+    bitOffset: 0
+    mode: 'RW'
+    
+  - name: UserReset
+    desc: 'Reset the device'
+    offset: 0x10C
+    bitSize: 1
+    bitOffset: 0
+    mode: 'RW'
+    
+  - name: FdSerial
+    offset: 0x300
+    bitSize: 64
+    bitOffset: 0
+    mode: 'RO'
+
+  - name: DeviceId
+    offset: 0x500
+    bitSize: 32
+    bitOffset: 0
+    mode: 'RO'

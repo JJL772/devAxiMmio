@@ -1,0 +1,35 @@
+registers:
+  - name: DMA_SIZE_G
+    offset: 0x400
+    bitSize: 32
+    bitOffset: 0
+    mode: 'RO'
+
+  - name: DMA_CLK_FREQ_C
+    offset: 0x404
+    bitSize: 32
+    bitOffset: 0
+    units: 'Hz'
+    mode: 'RO'
+
+  - name: AppClkFreq
+    desc: 'Application clock frequency'
+    offset: 0x40C
+    bitSize: 32
+    bitOffset: 0
+    mode: 'RO'
+
+  - name: DspClkFreq
+    desc: 'DSP clock frequency'
+    offset: 0x410
+    bitSize: 32
+    bitOffset: 0
+    mode: 'RO'
+    
+  # TODO: Make me an enum
+  - name: HW_TYPE_C
+    desc: 'Hardware type'
+    offset: 0x418
+    bitSize: 32
+    bitOffset: 0
+    mode: 'RO'

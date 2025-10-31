@@ -1,0 +1,15 @@
+record(longin, "SamplePV:01") {
+	field(VAL, "123")
+}
+
+record(longin, "SYS:DMA_SIZE_G") {
+	field(INP, "@reg=axi0,off=0x400,bits=32")
+	field(DTYP, "devAxiMmio")
+	field(SCAN, "1 second")
+}
+
+record(longin, "SYS:DMA_CLK_FREQ_C") {
+	field(INP, "@reg=axi0,off=0x404,bits=32")
+	field(DTYP, "devAxiMmio")
+	field(SCAN, "1 second")
+}
